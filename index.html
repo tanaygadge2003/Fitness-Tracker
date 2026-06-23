@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitTrack Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>🏋️ FitTrack</h2>
+
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Workouts</li>
+            <li>Meals</li>
+            <li>Progress</li>
+            <li>Settings</li>
+        </ul>
+    </aside>
+
+    <main>
+
+        <header>
+            <h1>Fitness Dashboard</h1>
+            <button id="themeBtn">🌙</button>
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Calories Burned</h3>
+                <h1>650</h1>
+            </div>
+
+            <div class="card">
+                <h3>Steps</h3>
+                <h1>12,500</h1>
+            </div>
+
+            <div class="card">
+                <h3>Water Intake</h3>
+                <h1>2.5 L</h1>
+            </div>
+
+            <div class="card">
+                <h3>Workout Time</h3>
+                <h1>75 Min</h1>
+            </div>
+
+        </section>
+
+        <section class="tracker-section">
+
+            <div class="workout-box">
+                <h2>Add Workout</h2>
+
+                <input type="text" id="workoutInput"
+                placeholder="Workout Name">
+
+                <button onclick="addWorkout()">
+                    Add Workout
+                </button>
+
+                <ul id="workoutList"></ul>
+
+            </div>
+
+            <div class="meal-box">
+
+                <h2>Add Meal</h2>
+
+                <input type="text" id="mealInput"
+                placeholder="Meal Name">
+
+                <button onclick="addMeal()">
+                    Add Meal
+                </button>
+
+                <ul id="mealList"></ul>
+
+            </div>
+
+        </section>
+
+        <section class="chart-section">
+
+            <h2>Weight Progress</h2>
+
+            <canvas id="weightChart"></canvas>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
